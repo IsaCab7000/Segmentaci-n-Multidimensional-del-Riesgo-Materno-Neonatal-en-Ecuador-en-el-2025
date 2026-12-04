@@ -1,0 +1,2 @@
+# Segmentaci-n-Multidimensional-del-Riesgo-Materno-Neonatal-en-Ecuador-en-el-2025
+Análisis exploratorio y segmentación con K-Means de datos materno-neonatales de Ecuador (2025), utilizando registros del INEC para identificar perfiles de vulnerabilidad y patrones territoriales.  Es profesional, concreta y contiene palabras clave importantes para reclutadores: Python, análisis exploratorio, K-Means y segmentación de datos.
