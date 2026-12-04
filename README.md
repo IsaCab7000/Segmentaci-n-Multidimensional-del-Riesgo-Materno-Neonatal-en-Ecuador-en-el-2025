@@ -9,11 +9,11 @@
   </p>
 </div><hr><h2>📊 Vista previa</h2><p align="center">
   <!-- Cuando agregues tus capturas, quita los comentarios y conserva los nombres de archivo. -->
-  <!-- <img src="images/vulnerabilidad_provincial.png" alt="Mapa de vulnerabilidad materno-neonatal por provincia" width="90%"> -->
+  <img src="images/vulnerabilidad_provincial.png" alt="Mapa de vulnerabilidad materno-neonatal por provincia" width="90%">
   <em>Mapa de vulnerabilidad materno-neonatal por provincia</em>
 </p>
 <p align="center">
-  <!-- <img src="images/perfiles_kmeans.png" alt="Perfiles identificados mediante K-Means" width="90%"> -->
+  <img src="images/perfiles_kmeans.png" alt="Perfiles identificados mediante K-Means" width="90%">
   <em>Perfiles identificados mediante segmentación K-Means</em>
 </p><hr><h2>🎯 Objetivo y preguntas de análisis</h2><p>El proyecto busca identificar patrones maternos, neonatales y territoriales que permitan describir distintos perfiles de vulnerabilidad en los registros estadísticos de Ecuador correspondientes a 2025.</p><ol>
   <li>¿Qué perfiles perinatales se identifican entre los nacidos vivos?</li>
